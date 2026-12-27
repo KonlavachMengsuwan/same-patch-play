@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Daylight fades. Can you spot the same field? A six-round illustrated landscape puzzle by Konlavach Mengsuwan.">
+<meta property="og:title" content="Same Patch?">
+<meta property="og:description" content="Can you find the same field at dusk? Six illustrated puzzles by Konlavach Mengsuwan.">
+<meta property="og:image" content="https://konlavachmengsuwan.github.io/same-patch-play/docs/desktop.png">
+<meta property="og:image:alt" content="One countryside scene in daylight and three possible views at dusk.">
+<meta name="theme-color" content="#f9f8ee">
+<title>Same Patch? · Konlavach Mengsuwan</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23153e31'/%3E%3Ccircle cx='35' cy='25' r='13' fill='%23f4c655'/%3E%3Cpath d='M9 29Q39 28 54 46M11 40Q30 41 41 53M51 24L31 34' stroke='white' stroke-width='5' fill='none'/%3E%3C/svg%3E">
+<style>/*STYLE*/</style>
+</head>
+<body>
+<header><div class="top">
+<div class="brand">
+<svg viewBox="0 0 64 64" aria-hidden="true"><defs><clipPath id="frame"><rect x="2" y="2" width="60" height="60" rx="26"/></clipPath></defs>
+<g clip-path="url(#frame)"><rect width="64" height="64" fill="#c6e7dc"/><circle cx="39" cy="21" r="13" fill="#f3b92b"/><path fill="#62964b" d="M-1 48Q26 29 66 21V66H0"/><path fill="#144c39" d="M-2 23Q44 32 65 53V68H-2"/><path d="M-4 23Q40 30 68 55M-4 34Q33 40 56 65M-4 46Q19 50 31 66M26 32L65 20M43 40L68 32" stroke="#f9f8ee" stroke-width="3" fill="none"/></g></svg>
+<div><div class="word">Same Patch<span>?</span></div><div class="credit">Created by Konlavach Mengsuwan</div></div></div>
+<div class="status"><div class="progress"><div id="round">Round 1 of 6</div><div id="bars" aria-hidden="true"></div></div>
+<div class="score"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v4c0 5-2 8-7 9-5-1-7-4-7-9zm7 13v4m-5 1h10M4 5H1c0 4 2 6 6 7m13-7h3c0 4-2 6-6 7" fill="#f3bd40" stroke="#644416" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span id="score">0 / 6</span></div></div>
+<div class="topTools">
+<button class="roundAction" id="sound" aria-label="Turn sound on" title="Sound off" aria-pressed="false"></button>
+<button class="how" id="how"><svg viewBox="0 0 24 24" class="i" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M9 9a3 3 0 0 1 6 0c0 2-3 2-3 4m0 3v.2"/></svg><span>How to play</span></button>
+</div></div></header>
+<main id="stage">
+<section class="topGame" aria-label="Daylight reference">
+<div class="copy">
+<div class="place"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="2.6"/></svg><span id="place"></span></div>
+<div id="prompt" aria-live="polite" aria-atomic="true"></div>
+<button class="primary" id="next" hidden>Next field</button>
+</div>
+<div class="ref shot"><div id="day"></div><span class="tag"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5" fill="#f9c23e"/><path d="M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5m13 13L20 20M4 20l1.5-1.5m13-13L20 4"/></svg>Daylight</span><button class="zoom" id="inspect" aria-label="Enlarge the daylight view"></button></div>
+</section>
+<div class="band"><div><svg viewBox="0 0 24 24" class="i" aria-hidden="true"><path d="M3 16h18M6 20h12M6 16a6 6 0 0 1 12 0M2 9l2 2m18-2-2 2m-8-7v2"/></svg>At dusk</div><span id="bandtip">Choose one field</span></div>
+<section id="choices" aria-label="Three fields at dusk"></section>
+<div class="endline"><span class="tip" id="tip">Use keys <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> or select a view.</span>
+<button id="share" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 14a5 5 0 0 1 .5-7l3-3a5 5 0 1 1 7 7l-2 2M15 10a5 5 0 0 1-.5 7l-3 3a5 5 0 0 1-7-7l2-2"/></svg><span>Copy challenge link</span></button></div>
+<p class="mobileCredit">Created by Konlavach Mengsuwan</p>
+</main>
+<dialog id="modal" aria-labelledby="modalHeading"><button class="close roundAction" aria-label="Close"><svg class="i" viewBox="0 0 24 24"><path d="M5 5l14 14m0-14L5 19"/></svg></button><div id="panel"></div></dialog>
+<script>/*CODE*/</script>
+</body></html>

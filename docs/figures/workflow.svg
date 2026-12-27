@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="740" height="652" viewBox="0 0 740 652" role="img" aria-labelledby="title description">
+  <title id="title">Same Patch? · How a round works</title>
+  <desc id="description">Look at the reference field. Compare three views, choose one, then check the result. Continue to the next round.</desc>
+  <defs>
+    <style>
+      text {font-family:Arial,Helvetica,sans-serif;fill:#153e31}
+      .step {font-size:27px;font-weight:700}
+      .hint {font-size:22px;fill:#385c51}
+      .number {fill:#f7f5ea;font-size:23px;text-anchor:middle;font-weight:700}
+      .rule {stroke:#d7ddcb;stroke-width:1.6}
+    </style>
+    <g id="soil">
+      <rect width="56" height="68" rx="8" fill="#ca7846"/>
+      <path d="M5 8H51M5 21H51M5 34H51M5 47H51M5 60H51" stroke="#af572f" stroke-width="3" stroke-linecap="round"/>
+      <path d="M10 15h4m30 12h3M20 52h4M9 39h4m28 17h3" stroke="#f4b77a" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <g id="plant">
+      <ellipse cx="0" cy="3" rx="7.5" ry="6" fill="#79451e" opacity=".36"/>
+      <path d="M0 5Q-11 5-9-5Q0-6 0 5" fill="#153e31"/>
+      <path d="M0 5Q-1-6 9-7Q12 4 0 5" fill="#5f8244" stroke="#153e31" stroke-width="1.5"/>
+      <path d="m0 5 4-6" stroke="#ccd989" stroke-width="1.5"/>
+    </g>
+    <g id="rock" fill="#f8dda3" stroke="#855537" stroke-width="1.4">
+      <path d="m-4-1 4-4 5 2 1 5-6 3-5-2Z"/>
+    </g>
+    <g id="a">
+      <use xlink:href="#soil"/>
+      <use xlink:href="#plant" x="14" y="12"/>
+      <use xlink:href="#plant" x="14" y="36"/>
+      <use xlink:href="#plant" x="42" y="50"/>
+      <use xlink:href="#rock" x="40" y="20"/>
+    </g>
+    <g id="b">
+      <use xlink:href="#soil"/>
+      <use xlink:href="#plant" x="14" y="12"/>
+      <use xlink:href="#plant" x="41" y="24"/>
+      <use xlink:href="#plant" x="20" y="54"/>
+      <use xlink:href="#rock" x="37" y="45"/>
+    </g>
+    <g id="c">
+      <use xlink:href="#soil"/>
+      <use xlink:href="#plant" x="14" y="12"/>
+      <use xlink:href="#plant" x="41" y="24"/>
+      <use xlink:href="#plant" x="38" y="54"/>
+      <use xlink:href="#rock" x="17" y="39"/>
+    </g>
+    <g id="options">
+      <use xlink:href="#a"/>
+      <use xlink:href="#b" x="68"/>
+      <use xlink:href="#c" x="136"/>
+      <g fill="#e2ece4" opacity=".14">
+        <rect width="56" height="68" rx="8"/>
+        <rect x="68" width="56" height="68" rx="8"/>
+        <rect x="136" width="56" height="68" rx="8"/>
+      </g>
+    </g>
+  </defs>
+  <rect width="740" height="652" fill="#f7f5ea"/>
+  <path d="M0 0H740V70H0Z" fill="#153e31"/>
+  <g transform="translate(30 17)" fill="#f4c655">
+    <path d="M18 37Q-2 37 0 16Q20 16 18 37M20 32Q12 3 39 1Q44 26 20 32"/>
+  </g>
+  <text x="88" y="45" style="fill:#f7f5ea;font-size:30px;font-weight:700">How a round works</text>
+  <text x="710" y="44" text-anchor="end" style="fill:#c0ddcd;font-size:23px;font-weight:700">Same Patch?</text>
+  <path class="rule" d="M95 191H708M95 303H708M95 415H708M95 527H708"/>
+  <path d="M51 135V583" fill="none" stroke="#97b29e" stroke-width="3" stroke-dasharray="6 6"/>
+  <g transform="translate(0 135)">
+    <circle cx="51" r="23" fill="#153e31"/><text class="number" x="51" y="8">1</text>
+    <g transform="translate(173 -42.5) scale(1.25)"><use xlink:href="#b"/></g>
+    <path d="M157-27V-43H171M245-43H259V-27M157 27V43H171M245 43H259V27" stroke="#153e31" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <text class="step" x="334" y="-6">Study the reference</text>
+    <text class="hint" x="334" y="26">Pick out a few landmarks.</text>
+  </g>
+  <g transform="translate(0 247)">
+    <circle cx="51" r="23" fill="#153e31"/><text class="number" x="51" y="8">2</text>
+    <use xlink:href="#options" x="112" y="-34"/>
+    <text class="step" x="334" y="-6">Compare three views</text>
+    <text class="hint" x="334" y="26">Look for the same arrangement.</text>
+  </g>
+  <g transform="translate(0 359)">
+    <circle cx="51" r="23" fill="#153e31"/><text class="number" x="51" y="8">3</text>
+    <use xlink:href="#options" x="112" y="-34"/>
+    <rect x="176" y="-38" width="64" height="76" rx="11" fill="none" stroke="#153e31" stroke-width="4"/>
+    <path d="M211 5 242 22 230 25 238 41 228 46 220 29 211 37Z" stroke="#153e31" stroke-width="3" stroke-linejoin="round" fill="#f4c655"/>
+    <text class="step" x="334" y="-6">Choose your match</text>
+    <text class="hint" x="334" y="26">Select one of the three views.</text>
+  </g>
+  <g transform="translate(0 471)">
+    <circle cx="51" r="23" fill="#153e31"/><text class="number" x="51" y="8">4</text>
+    <use xlink:href="#b" x="117" y="-34"/>
+    <use xlink:href="#b" x="243" y="-34"/>
+    <rect x="243" y="-34" width="56" height="68" rx="8" fill="#e2ece4" opacity=".14"/>
+    <path d="M154 11H280" stroke="#153e31" stroke-width="2.5" stroke-dasharray="4 4"/>
+    <g fill="none" stroke="#fff4e0" stroke-width="2.5"><circle cx="154" cy="11" r="11"/><circle cx="280" cy="11" r="11"/></g>
+    <circle cx="208" r="22" fill="#153e31"/>
+    <path d="m197 0 8 8 14-16" fill="none" stroke="#f4c655" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text class="step" x="334" y="-6">Check the result</text>
+    <text class="hint" x="334" y="26">See which details lined up.</text>
+  </g>
+  <g transform="translate(0 583)">
+    <circle cx="51" r="23" fill="#153e31"/><text class="number" x="51" y="8">5</text>
+    <path d="M127 0H200M181-19 200 0 181 19" fill="none" stroke="#ae4c27" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(221 -38) rotate(-8 28 34)">
+      <rect width="56" height="68" rx="8" fill="#688f78"/>
+    </g>
+    <use xlink:href="#a" x="234" y="-29"/>
+    <text class="step" x="334" y="-6">Play the next round</text>
+    <text class="hint" x="334" y="26">Start fresh with a new field.</text>
+  </g>
+</svg>

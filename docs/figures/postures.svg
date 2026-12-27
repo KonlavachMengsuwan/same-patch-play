@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="740" height="648" viewBox="0 0 740 648" role="img" aria-labelledby="title description">
+  <title id="title">Same Patch? · Keyboard and touch controls</title>
+  <desc id="description">On a laptop press 1, 2 or 3 to choose a view, then Enter to continue. On a portrait or landscape phone, tap a view and tap to continue after checking the result.</desc>
+  <defs>
+    <style>
+      text {font-family:Arial,Helvetica,sans-serif;fill:#153e31}
+      .title {font-size:28px;font-weight:700}
+      .body {font-size:23px}
+      .key {font-size:22px;font-weight:700;text-anchor:middle}
+      .device {fill:#153e31;stroke:#0c2e24;stroke-width:3;stroke-linejoin:round}
+      .skin {fill:#e6a06d;stroke:#753c25;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+      .nail {fill:#f4c095;stroke:#aa633f;stroke-width:1.75}
+      .sleeve {fill:#2f756b;stroke:#153e31;stroke-width:3;stroke-linejoin:round}
+    </style>
+    <g id="leaf" stroke="#153e31" stroke-width="1">
+      <path d="M0 4Q-9 4-8-4Q0-4 0 4" fill="#62915b"/>
+      <path d="M0 4Q-1-5 7-6Q8 2 0 4" fill="#b5d77f"/>
+    </g>
+    <g id="field">
+      <rect width="68" height="59" rx="5" fill="#c87643"/>
+      <path d="M6 9h56M6 21h56M6 33h56M6 45h56M6 55h56" stroke="#ae4c27" stroke-width="3.5" stroke-linecap="round"/>
+      <use xlink:href="#leaf" x="16" y="12"/>
+      <use xlink:href="#leaf" x="47" y="20"/>
+      <use xlink:href="#leaf" x="26" y="46"/>
+      <ellipse cx="46" cy="38" rx="5" ry="3.5" fill="#f3d9a1"/>
+    </g>
+    <g id="views">
+      <rect width="136" height="79" rx="5" fill="#f7f5ea"/>
+      <rect width="136" height="10" rx="3" fill="#b6d2c3"/>
+      <path d="M6 5H35M111 5H129" stroke="#327366" stroke-width="3.5" stroke-linecap="round"/>
+      <use xlink:href="#field" transform="translate(5 17) scale(.93)"/>
+      <use xlink:href="#field" transform="translate(74 32) scale(.255)"/>
+      <use xlink:href="#field" transform="translate(94 32) scale(.255)"/>
+      <use xlink:href="#field" transform="translate(114 32) scale(.255)"/>
+      <rect x="92" y="30" width="21" height="19" rx="3" fill="none" stroke="#153e31" stroke-width="2"/>
+      <rect x="87" y="57" width="30" height="8" rx="4" fill="#327366"/>
+    </g>
+    <g id="rearHand">
+      <path class="skin" d="M22 124Q24 108 15 98Q2 84 1 61L4 33Q5 21 18 18L40 11Q53 7 55 17L52 48 73 75Q67 96 53 106L49 122Z"/>
+    </g>
+    <g id="frontHand">
+      <path class="skin" d="M6 84Q-4 66 8 50L26 33Q36 24 42 30Q50 37 41 47L29 61Q41 75 29 89"/>
+      <path class="nail" d="M28 34Q37 25 41 31Q45 35 37 43L32 44 26 38Z"/>
+      <path class="sleeve" d="M16 111L54 105 63 137 7 137Z"/>
+      <path d="M18 121 53 115" stroke="#aacbbb" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <g id="keycap">
+      <rect y="3" width="36" height="33" rx="6" fill="#153e31"/>
+      <rect width="36" height="33" rx="6" fill="#f4c655" stroke="#153e31" stroke-width="2"/>
+    </g>
+  </defs>
+  <rect width="740" height="648" fill="#f7f5ea"/>
+  <path d="M30 216H710M30 432H710" fill="none" stroke="#cdd8c6" stroke-width="2"/>
+  <!-- Keyboard -->
+  <g transform="translate(40 29)">
+    <ellipse cx="139" cy="82" rx="140" ry="90" fill="#e1eddc"/>
+    <ellipse cx="139" cy="141" rx="133" ry="13" fill="#bed2bb"/>
+    <rect x="40" y="4" width="198" height="117" rx="10" class="device"/>
+    <use xlink:href="#views" transform="translate(50 13) scale(1.31)"/>
+    <path d="M39 121H239L267 147Q267 153 261 153H17Q11 153 11 147Z" fill="#6c9889" stroke="#153e31" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M39 119H239L267 147H11Z" fill="#bfd9d0" stroke="#153e31" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M57 125H221M50 131H228M44 137H110M169 137H234" fill="none" stroke="#153e31" stroke-width="4" stroke-dasharray="8 3"/>
+    <path d="M68 125H98M207 131H225" stroke="#f4c655" stroke-width="4" stroke-dasharray="8 3"/>
+    <path d="M117 136H161L165 143H113Z" fill="#80aa9a" stroke="#153e31" stroke-width="1.5"/>
+  </g>
+  <g transform="translate(350 58)">
+    <text class="title">Laptop keyboard</text>
+    <text y="53" class="body">Press</text>
+    <use xlink:href="#keycap" x="69" y="28"/><text class="key" x="87" y="52">1</text>
+    <use xlink:href="#keycap" x="121" y="28"/><text class="key" x="139" y="52">2</text>
+    <use xlink:href="#keycap" x="197" y="28"/><text class="key" x="215" y="52">3</text>
+    <text x="107" y="53" class="body">,</text><text x="166" y="53" class="body">or</text>
+    <text x="244" y="53" class="body">to choose.</text>
+    <text y="105" class="body">Press</text>
+    <rect x="69" y="84" width="85" height="33" rx="6" fill="#153e31"/>
+    <rect x="69" y="81" width="85" height="33" rx="6" fill="#f4c655" stroke="#153e31" stroke-width="2"/>
+    <text class="key" x="111.5" y="105">Enter</text>
+    <text x="165" y="105" class="body">to continue.</text>
+  </g>
+  <!-- Portrait -->
+  <g transform="translate(40 233)">
+    <ellipse cx="139" cy="91" rx="140" ry="93" fill="#dbe9e9"/>
+    <g transform="translate(60 -2) rotate(-8 80 96)">
+      <path class="skin" d="M38 169Q34 156 14 132Q1 118 3 98L12 56Q16 43 26 46L91 56 119 40Q131 35 134 44Q137 50 130 56L119 66Q135 56 139 66Q142 74 129 82Q144 76 144 87Q146 94 133 102Q144 97 146 107Q147 113 137 120L105 145Q95 154 94 169Z"/>
+      <rect x="35" y="3" width="89" height="156" rx="15" class="device"/>
+      <rect x="41" y="9" width="77" height="144" rx="10" fill="#f7f5ea"/>
+      <rect x="67" y="11" width="25" height="5" rx="2.5" fill="#153e31"/>
+      <rect x="47" y="21" width="65" height="8" rx="3" fill="#b6d2c3"/>
+      <use xlink:href="#field" transform="translate(47 34) scale(.95)"/>
+      <use xlink:href="#field" transform="translate(47 102) scale(.28)"/>
+      <use xlink:href="#field" transform="translate(70 102) scale(.28)"/>
+      <use xlink:href="#field" transform="translate(93 102) scale(.28)"/>
+      <rect x="63" y="129" width="34" height="10" rx="5" fill="#327366"/>
+      <path class="skin" d="M6 124Q-4 101 17 89L41 82Q57 76 61 85Q65 94 50 101L36 108Q50 124 39 138"/>
+      <path class="nail" d="M43 83Q55 78 59 85Q62 92 49 97L44 96 39 87Z"/>
+      <path class="sleeve" d="M30 157H100L105 185H25Z"/>
+      <path d="M32 166H98" stroke="#aacbbb" stroke-width="3.5"/>
+    </g>
+  </g>
+  <g transform="translate(350 279)">
+    <text class="title">Phone · portrait</text>
+    <text class="body" y="44">Hold upright. Tap a view.</text>
+    <text class="body" y="80">Check the result, then tap</text>
+    <text class="body" y="110">to continue.</text>
+  </g>
+  <!-- Landscape -->
+  <g transform="translate(40 454)">
+    <ellipse cx="139" cy="86" rx="140" ry="93" fill="#f4e3bf"/>
+    <g transform="translate(9 17)">
+      <use xlink:href="#rearHand"/>
+      <use xlink:href="#rearHand" transform="translate(260 0) scale(-1 1)"/>
+      <rect x="21" y="6" width="218" height="104" rx="16" class="device"/>
+      <use xlink:href="#views" transform="translate(36 12) scale(1.38 1.16)"/>
+      <path d="M30 47V68" stroke="#76a18f" stroke-width="3" stroke-linecap="round"/>
+      <use xlink:href="#frontHand"/>
+      <use xlink:href="#frontHand" transform="translate(260 0) scale(-1 1)"/>
+    </g>
+  </g>
+  <g transform="translate(350 495)">
+    <text class="title">Phone · landscape</text>
+    <text class="body" y="44">Hold sideways with both hands.</text>
+    <text class="body" y="80">Tap a view. Check the result,</text>
+    <text class="body" y="110">then tap to continue.</text>
+  </g>
+</svg>
